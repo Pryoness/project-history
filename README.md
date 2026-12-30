@@ -2,7 +2,7 @@
 
 A record of how projects develop from proposed changes into published releases.
 
-## Edition 1
+## Edition 2
 
 Version archive · Progress board · Publication queue · Release rehearsals
 

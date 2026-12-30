@@ -2,4 +2,4 @@
 
 Tracks projects waiting for publication and helps interrupted updates resume.
 
-Last updated in edition 1.
+Last updated in edition 2.

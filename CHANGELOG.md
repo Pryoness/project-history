@@ -1,5 +1,14 @@
 # Editions
 
+## Project History · Edition 2
+
+Updated features
+
+- **Version archive** — Keeps approved revisions organized by project so earlier work can be revisited.
+- **Progress board** — Uses cards to distinguish work in progress from published revisions.
+- **Publication queue** — Tracks projects waiting for publication and helps interrupted updates resume.
+- **Release rehearsals** — Uses sample projects to check how publishing and recovery handle interruptions.
+
 ## Project History · Edition 1
 
 Included features

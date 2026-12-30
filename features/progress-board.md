@@ -2,4 +2,4 @@
 
 Uses cards to distinguish work in progress from published revisions.
 
-Last updated in edition 1.
+Last updated in edition 2.
