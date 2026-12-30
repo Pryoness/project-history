@@ -2,9 +2,9 @@
 
 A record of how projects develop from proposed changes into published releases.
 
-## Edition 4
+## Edition 5
 
-Version archive · Release rehearsals
+Version archive · Progress board · Release rehearsals
 
 ## Features
 
