@@ -2,7 +2,7 @@
 
 A record of how projects develop from proposed changes into published releases.
 
-## Edition 3
+## Edition 4
 
 Version archive · Release rehearsals
 

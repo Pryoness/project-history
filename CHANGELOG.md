@@ -1,5 +1,12 @@
 # Editions
 
+## Project History · Edition 4
+
+Updated features
+
+- **Version archive** — Keeps approved revisions organized by project so earlier work can be revisited.
+- **Release rehearsals** — Uses sample projects to check how publishing and recovery handle interruptions.
+
 ## Project History · Edition 3
 
 Updated features
