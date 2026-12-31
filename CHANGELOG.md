@@ -1,5 +1,12 @@
 # Editions
 
+## Project History · Edition 14
+
+Updated features
+
+- **Version archive** — Keeps approved revisions organized by project so earlier work can be revisited.
+- **Release rehearsals** — Checks restored viewers and media sorting with sample files before release.
+
 ## Project History · Edition 13
 
 Updated features

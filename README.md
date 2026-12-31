@@ -2,9 +2,9 @@
 
 A record of how projects develop from proposed changes into published releases.
 
-## Edition 13
+## Edition 14
 
-Release rehearsals
+Version archive · Release rehearsals
 
 ## Features
 
@@ -22,4 +22,4 @@ Tracks projects waiting for publication and helps interrupted updates resume.
 
 ### Release rehearsals
 
-Uses sample projects to check how publishing and recovery handle interruptions.
+Checks restored viewers and media sorting with sample files before release.
