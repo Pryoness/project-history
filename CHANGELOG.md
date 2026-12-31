@@ -1,5 +1,13 @@
 # Editions
 
+## Project History · Edition 11
+
+Updated features
+
+- **Version archive** — Keeps approved revisions organized by project so earlier work can be revisited.
+- **Progress board** — Uses cards to distinguish work in progress from published revisions.
+- **Release rehearsals** — Uses sample projects to check how publishing and recovery handle interruptions.
+
 ## Project History · Edition 10
 
 Updated features
