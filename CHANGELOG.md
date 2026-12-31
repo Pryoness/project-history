@@ -1,5 +1,12 @@
 # Editions
 
+## Project History · Edition 21
+
+Updated features
+
+- **Version archive** — Keeps approved revisions organized by project so earlier work can be revisited.
+- **Progress board** — Matches local dawn and dusk across sites using one verified daylight table without requesting a location.
+
 ## Project History · Edition 20
 
 Updated features
