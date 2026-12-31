@@ -1,5 +1,11 @@
 # Editions
 
+## Project History · Edition 13
+
+Updated features
+
+- **Release rehearsals** — Uses sample projects to check how publishing and recovery handle interruptions.
+
 ## Project History · Edition 12
 
 Updated features
