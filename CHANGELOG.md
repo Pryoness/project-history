@@ -1,5 +1,11 @@
 # Editions
 
+## Project History · Edition 16
+
+Updated features
+
+- **Version archive** — Keeps approved revisions organized by project so earlier work can be revisited.
+
 ## Project History · Edition 15
 
 Updated features
