@@ -2,9 +2,9 @@
 
 A record of how projects develop from proposed changes into published releases.
 
-## Edition 14
+## Edition 15
 
-Version archive · Release rehearsals
+Version archive · Progress board · Release rehearsals
 
 ## Features
 
@@ -14,7 +14,7 @@ Keeps approved revisions organized by project so earlier work can be revisited.
 
 ### Progress board
 
-Uses cards to distinguish work in progress from published revisions.
+Matches local dawn and dusk across sites using one verified daylight table without requesting a location.
 
 ### Publication queue
 

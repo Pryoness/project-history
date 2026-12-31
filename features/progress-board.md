@@ -1,5 +1,5 @@
 # Progress board
 
-Uses cards to distinguish work in progress from published revisions.
+Matches local dawn and dusk across sites using one verified daylight table without requesting a location.
 
-Last updated in edition 12.
+Last updated in edition 15.

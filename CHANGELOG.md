@@ -1,5 +1,13 @@
 # Editions
 
+## Project History · Edition 15
+
+Updated features
+
+- **Version archive** — Keeps approved revisions organized by project so earlier work can be revisited.
+- **Progress board** — Matches local dawn and dusk across sites using one verified daylight table without requesting a location.
+- **Release rehearsals** — Checks restored viewers and media sorting with sample files before release.
+
 ## Project History · Edition 14
 
 Updated features
