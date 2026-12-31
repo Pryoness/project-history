@@ -2,7 +2,7 @@
 
 A record of how projects develop from proposed changes into published releases.
 
-## Edition 16
+## Edition 17
 
 Version archive
 
