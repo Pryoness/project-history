@@ -2,9 +2,9 @@
 
 A record of how projects develop from proposed changes into published releases.
 
-## Edition 7
+## Edition 8
 
-Progress board
+Release rehearsals
 
 ## Features
 
