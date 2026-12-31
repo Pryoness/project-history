@@ -1,5 +1,11 @@
 # Editions
 
+## Project History · Edition 9
+
+Updated features
+
+- **Progress board** — Uses cards to distinguish work in progress from published revisions.
+
 ## Project History · Edition 8
 
 Updated features
