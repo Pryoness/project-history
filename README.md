@@ -2,7 +2,7 @@
 
 A record of how projects develop from proposed changes into published releases.
 
-## Edition 26
+## Edition 27
 
 Progress board
 

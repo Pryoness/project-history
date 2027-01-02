@@ -1,5 +1,11 @@
 # Editions
 
+## Project History · Edition 27
+
+Updated features
+
+- **Progress board** — Matches local dawn and dusk across sites using one verified daylight table without requesting a location.
+
 ## Project History · Edition 26
 
 Updated features
