@@ -2,9 +2,9 @@
 
 A record of how projects develop from proposed changes into published releases.
 
-## Edition 25
+## Edition 26
 
-Version archive
+Progress board
 
 ## Features
 
